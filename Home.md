@@ -1,6 +1,7 @@
 Welcome to the pleasurable-ui wiki!
 
 # Pagina's
+Links naar de pagina's van de wiki.
 
 * [Analyseren](https://github.com/Robin1224/pleasurable-ui/wiki/1.-Analyseren%F0%9F%94%8E)
 * [Ontwerpen](https://github.com/Robin1224/pleasurable-ui/wiki/2.-Ontwerpen%E2%9C%8F)
